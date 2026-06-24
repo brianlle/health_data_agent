@@ -1,0 +1,6 @@
+# Core agent
+claude-agent-sdk
+
+# Notebook walkthrough (demo.ipynb) only
+pandas
+jupyter

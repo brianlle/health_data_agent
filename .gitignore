@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.env
+health.db
+audit.log
+.ipynb_checkpoints/
